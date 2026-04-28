@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>姐姐的充电站</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>✨ 姐姐的专属充电站 ✨</h1>
+            <p>这里有专属你的温柔和快乐</p>
+        </header>
+
+        <section class="card tip-card">
+            <h2>📌 今日温柔提示</h2>
+            <p id="daily-tip">今天也要好好吃饭，别累着啦～</p>
+        </section>
+
+        <section class="card mood-card">
+            <h2>💭 今日心情打卡</h2>
+            <div class="mood-buttons">
+                <button class="mood-btn" data-mood="开心">😊 开心</button>
+                <button class="mood-btn" data-mood="有点累">😌 有点累</button>
+                <button class="mood-btn" data-mood="不开心">😔 不开心</button>
+            </div>
+            <p id="mood-feedback"></p>
+        </section>
+
+        <section class="card love-card">
+            <h2>💌 随机温柔小句子</h2>
+            <p id="love-sentence">点击下方按钮，获取专属你的温柔～</p>
+            <button id="love-btn">获取温柔</button>
+        </section>
+
+        <section class="card message-card">
+            <h2>📝 给姐姐的悄悄话</h2>
+            <div class="message-board">
+                <p>不管什么时候，只要你需要，我都在。</p>
+                <p>累了就来这里歇一歇，这里永远是你的安全区。</p>
+                <p>今天也超想你呀～</p>
+            </div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
